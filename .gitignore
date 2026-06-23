@@ -1,0 +1,15 @@
+# Virtual Environment
+bi_env/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# VS Code
+.vscode/

@@ -1,0 +1,259 @@
+/* =====================================================
+   BUSINESS INSIGHT CARDS
+===================================================== */
+
+.insight-up {
+
+    background: linear-gradient(
+        135deg,
+        rgba(34,197,94,0.25),
+        rgba(34,197,94,0.08)
+    );
+
+    border-radius: 20px;
+
+    padding: 24px;
+
+    color: #F8FAFC;
+
+    box-shadow:
+        0 8px 24px rgba(0,0,0,0.25);
+}
+
+
+.insight-stable {
+
+    background: linear-gradient(
+        135deg,
+        rgba(59,130,246,0.25),
+        rgba(59,130,246,0.08)
+    );
+
+    border-radius: 20px;
+
+    padding: 24px;
+
+    color: #F8FAFC;
+
+    box-shadow:
+        0 8px 24px rgba(0,0,0,0.25);
+}
+
+
+.insight-down {
+
+    background: linear-gradient(
+        135deg,
+        rgba(239,68,68,0.25),
+        rgba(239,68,68,0.08)
+    );
+
+    border-radius: 20px;
+
+    padding: 24px;
+
+    color: #F8FAFC;
+
+    box-shadow:
+        0 8px 24px rgba(0,0,0,0.25);
+}
+
+
+/* Headings */
+
+.insight-up h4,
+.insight-stable h4,
+.insight-down h4 {
+
+    color: #FFFFFF;
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+    line-height: 1.4;
+
+    margin-top: 0;
+
+    margin-bottom: 18px;
+}
+
+/* Lists */
+
+.insight-up li,
+.insight-stable li,
+.insight-down li {
+
+    margin-bottom: 10px;
+
+    line-height: 1.6;
+}
+
+
+/* Metrics */
+
+.insight-metric {
+
+    font-weight: 600;
+
+    color: #FFFFFF;
+}
+
+/************************************************
+TREND KPI CARD
+************************************************/
+
+div.trend-up,
+div.trend-stable,
+div.trend-down {
+
+    border-radius: 16px !important;
+
+    padding: 22px !important;
+
+    min-height: 125px !important;
+
+    box-sizing: border-box !important;
+
+    display: flex !important;
+
+    flex-direction: column !important;
+
+    justify-content: center !important;
+
+    transition: all 0.25s ease !important;
+}
+
+
+/************************************************
+LABEL
+************************************************/
+
+div.trend-up .trend-label,
+div.trend-stable .trend-label,
+div.trend-down .trend-label {
+
+    color: #CBD5E1 !important;
+
+    font-size: 14px !important;
+
+    font-weight: 600 !important;
+
+    text-transform: uppercase !important;
+
+    letter-spacing: 0.8px !important;
+
+    margin-bottom: 10px !important;
+}
+
+
+/************************************************
+VALUE
+************************************************/
+
+div.trend-up .trend-value,
+div.trend-stable .trend-value,
+div.trend-down .trend-value {
+
+    font-size: 38px !important;
+
+    font-weight: 700 !important;
+
+    line-height: 1.1 !important;
+}
+
+
+/************************************************
+UPWARD
+************************************************/
+
+div.trend-up {
+
+    background: linear-gradient(
+        135deg,
+        rgba(34,197,94,0.15),
+        rgba(34,197,94,0.05)
+    ) !important;
+
+    border: 1px solid rgba(74,222,128,0.35) !important;
+
+    border-top: 3px solid #22C55E !important;
+
+    box-shadow:
+        0 0 20px rgba(34,197,94,0.15),
+        0 8px 24px rgba(0,0,0,0.30) !important;
+}
+
+div.trend-up .trend-value {
+
+    color: #4ADE80 !important;
+}
+
+
+/************************************************
+STABLE
+************************************************/
+
+div.trend-stable {
+
+    background: linear-gradient(
+        135deg,
+        rgba(59,130,246,0.15),
+        rgba(59,130,246,0.05)
+    ) !important;
+
+    border: 1px solid rgba(96,165,250,0.35) !important;
+
+    border-top: 3px solid #3B82F6 !important;
+
+    box-shadow:
+        0 0 20px rgba(59,130,246,0.15),
+        0 8px 24px rgba(0,0,0,0.30) !important;
+}
+
+div.trend-stable .trend-value {
+
+    color: #60A5FA !important;
+}
+
+
+/************************************************
+DOWNWARD
+************************************************/
+
+div.trend-down {
+
+    background: linear-gradient(
+        135deg,
+        rgba(239,68,68,0.18),
+        rgba(239,68,68,0.05)
+    ) !important;
+
+    border: 1px solid rgba(248,113,113,0.35) !important;
+
+    border-top: 3px solid #EF4444 !important;
+
+    box-shadow:
+        0 0 22px rgba(239,68,68,0.18),
+        0 8px 24px rgba(0,0,0,0.30) !important;
+}
+
+div.trend-down .trend-value {
+
+    color: #F87171 !important;
+}
+
+
+/************************************************
+HOVER
+************************************************/
+
+div.trend-up:hover,
+div.trend-stable:hover,
+div.trend-down:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 12px 30px rgba(0,0,0,0.35) !important;
+}

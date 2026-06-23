@@ -1,0 +1,217 @@
+/* =========================
+   CUSTOMER SEGMENTS
+========================= */
+
+/* Shared Card Style */
+
+.vip-card,
+.loyal-card,
+.regular-card,
+.risk-card {
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 18px;
+
+    padding: 18px 20px;
+
+    min-height: 110px;
+
+    backdrop-filter: blur(10px);
+
+    transition: all 0.35s ease;
+
+    cursor: pointer;
+}
+
+/* Animated Shine */
+
+.vip-card::before,
+.loyal-card::before,
+.regular-card::before,
+.risk-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: -150%;
+
+    left: -150%;
+
+    width: 300%;
+
+    height: 300%;
+
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.12),
+        transparent
+    );
+
+    transition: all 0.8s ease;
+}
+
+.vip-card:hover::before,
+.loyal-card:hover::before,
+.regular-card:hover::before,
+.risk-card:hover::before {
+
+    top: 100%;
+    left: 100%;
+}
+
+/* Shared Label */
+
+.label {
+
+    font-size: 1.1rem;
+
+    font-weight: 700;
+
+    letter-spacing: 0.5px;
+
+    margin-bottom: 15px;
+}
+
+/* Shared Value */
+
+.value {
+
+    color: white;
+
+    font-size: 3.5rem;
+
+    font-weight: 800;
+
+    transition: all 0.3s ease;
+}
+
+/* Hover Number Animation */
+
+.vip-card:hover .value,
+.loyal-card:hover .value,
+.regular-card:hover .value,
+.risk-card:hover .value {
+
+    transform: scale(1.08);
+}
+
+/* =========================
+   VIP
+========================= */
+
+.vip-card {
+
+    background: linear-gradient(
+        135deg,
+        #3B2F00,
+        #8B6A00
+    );
+
+    border: 2px solid #FACC15;
+}
+
+.vip-card .label {
+
+    color: #FDE68A;
+}
+
+.vip-card:hover {
+
+    transform: translateY(-8px) scale(1.02);
+
+    box-shadow:
+        0 0 15px #FACC15,
+        0 0 35px rgba(250,204,21,0.4);
+}
+
+/* =========================
+   LOYAL
+========================= */
+
+.loyal-card {
+
+    background: linear-gradient(
+        135deg,
+        #0F3D2E,
+        #166534
+    );
+
+    border: 2px solid #22C55E;
+}
+
+.loyal-card .label {
+
+    color: #86EFAC;
+}
+
+.loyal-card:hover {
+
+    transform: translateY(-8px) scale(1.02);
+
+    box-shadow:
+        0 0 15px #22C55E,
+        0 0 35px rgba(34,197,94,0.4);
+}
+
+/* =========================
+   REGULAR
+========================= */
+
+.regular-card {
+
+    background: linear-gradient(
+        135deg,
+        #1E3A8A,
+        #2563EB
+    );
+
+    border: 2px solid #60A5FA;
+}
+
+.regular-card .label {
+
+    color: #BFDBFE;
+}
+
+.regular-card:hover {
+
+    transform: translateY(-8px) scale(1.02);
+
+    box-shadow:
+        0 0 15px #60A5FA,
+        0 0 35px rgba(96,165,250,0.4);
+}
+
+/* =========================
+   AT RISK
+========================= */
+
+.risk-card {
+
+    background: linear-gradient(
+        135deg,
+        #7F1D1D,
+        #991B1B
+    );
+
+    border: 2px solid #EF4444;
+}
+
+.risk-card .label {
+
+    color: #FCA5A5;
+}
+
+.risk-card:hover {
+
+    transform: translateY(-8px) scale(1.02);
+
+    box-shadow:
+        0 0 15px #EF4444,
+        0 0 35px rgba(239,68,68,0.4);
+}

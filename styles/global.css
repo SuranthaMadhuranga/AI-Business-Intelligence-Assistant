@@ -1,0 +1,432 @@
+/* =====================================================
+   AI BUSINESS INTELLIGENCE ASSISTANT
+   DARK EXECUTIVE THEME
+===================================================== */
+
+/* =====================================================
+   GLOBAL FONT
+===================================================== */
+
+html,
+body,
+[class*="css"] {
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* =====================================================
+   BACKGROUND
+===================================================== */
+
+[data-testid="stAppViewContainer"] {
+
+    background: linear-gradient(
+        180deg,
+        #0B1220 0%,
+        #101827 100%
+    );
+}
+
+/* =====================================================
+   MAIN CONTAINER
+===================================================== */
+
+.block-container {
+
+    max-width: 95%;
+
+    padding-top: 2rem;
+
+    padding-bottom: 2rem;
+}
+
+/* =====================================================
+   TITLES
+===================================================== */
+
+h1 {
+
+    color: #F8FAFC !important;
+
+    font-size: 2.6rem !important;
+
+    font-weight: 700 !important;
+}
+
+h2 {
+
+    color: #F8FAFC !important;
+
+    font-weight: 700 !important;
+}
+
+h3 {
+
+    color: #E2E8F0 !important;
+
+    font-weight: 600 !important;
+}
+
+
+/* =====================================================
+   TABS
+===================================================== */
+
+button[data-baseweb="tab"] *{
+
+    font-size: 20px !important;
+
+    font-weight: 500 !important;
+
+    color: #bdd2e5 !important;
+}
+
+
+/* =====================================================
+   KPI CARDS
+===================================================== */
+
+div[data-testid="stMetric"] {
+
+    background: #22304A;
+
+    border: 1px solid #3A4A68;
+
+    border-top: 2px solid #3B82F6;
+
+    border-radius: 16px;
+
+    padding: 22px;
+
+    box-shadow:
+        0 8px 24px rgba(0,0,0,0.30);
+
+    transition: all 0.2s ease;
+}
+
+div[data-testid="stMetric"]:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 28px rgba(0,0,0,0.35);
+}
+
+
+
+
+/* =====================================================
+   KPI LABEL
+===================================================== */
+
+[data-testid="stMetricLabel"] p {
+
+    color: #CBD5E1 !important;
+
+    font-size: 14px !important;
+
+    font-weight: 600 !important;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.8px;
+}
+
+/* =====================================================
+   KPI VALUE
+===================================================== */
+
+[data-testid="stMetricValue"] {
+
+    color: #FFFFFF !important;
+
+    font-size: 38px !important;
+
+    font-weight: 700 !important;
+}
+
+/* =====================================================
+   ALL CHARTS - GLOBAL STYLE
+===================================================== */
+
+.stPlotlyChart {
+    background: #1A2438;
+    border: 2px solid #3A4A68;
+    border-radius: 18px;
+    padding: 12px;
+    overflow: hidden;
+}
+
+.stPlotlyChart > div {
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   FILE UPLOADER
+===================================================== */
+
+[data-testid="stFileUploader"] {
+
+    background: #1A2438;
+
+    border: 1px solid #3A4A68;
+
+    border-radius: 16px;
+
+    padding: 14px;
+}
+
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.stButton > button {
+
+    background: #2563EB;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 10px;
+
+    font-weight: 600;
+}
+
+.stButton > button:hover {
+
+    background: #1D4ED8;
+}
+
+/* =====================================================
+   DATAFRAMES
+===================================================== */
+
+[data-testid="stDataFrame"] {
+
+    border: 1px solid #3A4A68;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+}
+
+/* =====================================================
+   SIDEBAR
+===================================================== */
+
+section[data-testid="stSidebar"] {
+
+    background: #111827;
+
+    border-right: 1px solid #3A4A68;
+}
+
+/* =====================================================
+   DIVIDER
+===================================================== */
+
+hr {
+
+    border-color: #334155;
+}
+
+/* =====================================================
+   SCROLLBAR
+===================================================== */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #111827;
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: #475569;
+
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+    background: #64748B;
+}
+
+/* =====================================================
+   EXECUTIVE / FUTURISTIC DATA TABLES
+===================================================== */
+
+/* Main dataframe container */
+[data-testid="stDataFrame"] {
+
+    background: #1A2438 !important;
+
+    border: 2px solid #35528C !important;
+
+    border-radius: 20px !important;
+
+    overflow: hidden !important;
+
+    padding: 10px !important;
+
+    box-shadow:
+        0 8px 24px rgba(0,0,0,0.25);
+}
+
+
+/* Dataframe wrapper */
+[data-testid="stDataFrame"] > div {
+
+    background: #1A2438 !important;
+}
+
+
+/* Canvas background */
+[data-testid="stDataFrame"] canvas {
+
+    background: #1A2438 !important;
+}
+
+
+/* Column headers */
+[data-testid="stDataFrame"] [role="columnheader"] {
+
+    background: rgba(255,255,255,0.04) !important;
+
+    color: #AFC8FF !important;
+
+    font-weight: 600 !important;
+
+    font-size: 15px !important;
+
+    border-bottom: 1px solid rgba(255,255,255,0.08) !important;
+}
+
+
+/* Grid cells */
+[data-testid="stDataFrame"] [role="gridcell"] {
+
+    color: #F8FAFC !important;
+
+    font-size: 15px !important;
+
+    text-align: left !important;
+
+    justify-content: flex-start !important;
+}
+
+
+/* Force all text left aligned */
+[data-testid="stDataFrame"] * {
+
+    text-align: left !important;
+}
+
+
+/* Hover */
+[data-testid="stDataFrame"] [role="row"]:hover {
+
+    background: rgba(59,130,246,0.08) !important;
+}
+
+
+/* Scrollbars */
+[data-testid="stDataFrame"] ::-webkit-scrollbar {
+
+    height: 8px;
+
+    width: 8px;
+}
+
+[data-testid="stDataFrame"] ::-webkit-scrollbar-thumb {
+
+    background: #35528C;
+
+    border-radius: 20px;
+}
+
+
+/* =====================================================
+   ST.TABLE STYLE
+===================================================== */
+
+.stTable {
+
+    background: #1A2438;
+
+    border: 2px solid #35528C;
+
+    border-radius: 20px;
+
+    padding: 12px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 8px 24px rgba(0,0,0,0.25);
+}
+
+
+.stTable table {
+
+    width: 100% !important;
+
+    border-collapse: collapse !important;
+
+    background: transparent !important;
+}
+
+
+/* Header */
+.stTable th {
+
+    background: rgba(255,255,255,0.04);
+
+    color: #AFC8FF !important;
+
+    font-size: 15px !important;
+
+    font-weight: 600 !important;
+
+    text-align: left !important;
+
+    padding: 10px 16px !important;
+
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+
+/* Cells */
+.stTable td {
+
+    color: #F8FAFC !important;
+
+    font-size: 15px !important;
+
+    text-align: left !important;
+
+    padding: 10px 16px !important;
+
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+
+/* Hover */
+.stTable tbody tr:hover {
+
+    background: rgba(59,130,246,0.08);
+}
+
+
+/* Remove last border */
+.stTable tbody tr:last-child td {
+
+    border-bottom: none;
+}
+
+
